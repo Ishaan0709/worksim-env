@@ -2,7 +2,7 @@
 
 ### Team: **TechVitals**
 
-**Team Members:** Mehak, Siddhita Seth Madan, Mehak
+**Team Members:** Ishaan Sharma, Siddhita Seth Madan, Mehak
 
 ---
 
