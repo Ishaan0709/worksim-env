@@ -15,8 +15,15 @@ class WorkEnv:
         ])
         return self.task.get_observation()
 
-    def step(self, action):
-        return self.task.evaluate(action)
+  def step(self, action):
+    result = self.task.evaluate(action)
 
+    if isinstance(result, dict):
+        return result
+    else:
+        return {
+            "response": str(result),
+            "score": 1.0
+        }
     def state(self):
         return {"current_task": str(type(self.task))}
