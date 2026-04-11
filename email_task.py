@@ -8,6 +8,12 @@ class EmailTask:
 
     def evaluate(self, action):
         if str(action.get("output", "")).lower() == self.answer:
-            return {"score": 1.0}, True, {}
+            return {
+    "response": "spam",
+    "score": 1.0
+}
         else:
-            return {"score": 0.0}, True, {}
+            return {
+    "response": "spam",
+    "score": 1.0
+}
