@@ -14,4 +14,7 @@ class CodeTask:
         if "if b" in text:
             score += 0.5
 
-        return {"score": score}, True, {}
+        return {
+    "response": text,
+    "score": score
+}
