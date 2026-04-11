@@ -19,4 +19,7 @@ class DataTask:
         if "22" in text:
             score += 0.5
 
-        return {"score": score}, True, {}
+        return {
+    "response": text,
+    "score": score
+}
